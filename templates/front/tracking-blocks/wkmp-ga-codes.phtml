@@ -1,0 +1,86 @@
+<?php
+/**
+ * Google analytics tracking.
+ */
+$first = '';
+
+if ( ! empty( $ga_data['tracking_number'] ) ) {
+	?>
+	gtag('config', '<?php echo esc_attr( $ga_data['tracking_number'] ); ?>' ,
+		<?php
+		if ( $debug_enabled ) {
+			?>
+			{'debug_mode': <?php echo esc_js( $debug_enabled ); ?>}
+		<?php } ?>
+	);
+
+	gtag('event', 'purchase', {
+		'transaction_id': <?php echo esc_js( absint( $ga_data['transaction']['id'] ) ); ?>,
+		'value' : <?php echo esc_js( floatval( $ga_data['transaction']['revenue'] ) ); ?>,
+		'tax' : <?php echo esc_js( floatval( $ga_data['transaction']['tax'] ) ); ?>,
+		'shipping' : <?php echo esc_js( floatval( $ga_data['transaction']['shipping'] ) ); ?>,
+		'currency' : '<?php echo esc_js( $ga_data['transaction']['currency'] ); ?>',
+		'coupon' : '<?php echo esc_js( $ga_data['transaction']['coupons'] ); ?>',
+		'items' : [
+			<?php
+			foreach ( $ga_data['products'] as $pro ) {
+				$category_names = empty( $pro['category'] ) ? array() : explode( ',', $pro['category'] );
+				?>
+			{
+				'item_id': '<?php echo esc_js( $pro['sku'] ); ?>',
+				'item_name': '<?php echo esc_attr( $pro['name'] ); ?>',
+				'price': <?php echo esc_js( $pro['price'] ); ?>,
+				'quantity': <?php echo esc_js( $pro['quantity'] ); ?>,
+				'brand': '<?php echo esc_js( $pro['brand'] ); ?>',
+				'index': <?php echo esc_js( $pro['index'] ); ?>,
+				'item_variant': '<?php echo esc_js( $pro['item_variant'] ); ?>',
+				<?php
+				foreach ( $category_names as $index => $category_name ) {
+					?>
+				'item_category<?php echo ( $index > 0 ) ? esc_attr( $index + 1 ) : esc_attr( $first ); ?>': '<?php echo esc_attr( $category_name ); ?>',
+					<?php
+				}
+				?>
+			},
+			<?php } ?>
+		]
+	});
+	<?php
+}
+
+if ( ! empty( $ga_data['seller_data'] ) ) {
+	foreach ( $ga_data['seller_data'] as $seller_id => $ga_seller_data ) {
+		?>
+		gtag('config', '<?php echo esc_attr( $ga_seller_data['tracking_number'] ); ?>' , {'debug_mode': true});
+
+		gtag('event', 'purchase', {
+			'transaction_id': <?php echo esc_js( absint( $ga_seller_data['id'] ) ); ?>,
+			'value' : <?php echo esc_js( floatval( $ga_seller_data['revenue'] ) ); ?>,
+			'currency' : '<?php echo esc_js( $ga_seller_data['currency'] ); ?>',
+				'items' : [
+					<?php
+					foreach ( $ga_seller_data['products'] as $pro ) {
+						$category_names = empty( $pro['category'] ) ? array() : explode( ',', $pro['category'] );
+						?>
+						{
+							'item_id': '<?php echo esc_js( $pro['sku'] ); ?>',
+							'item_name': '<?php echo esc_attr( $pro['name'] ); ?>',
+							'price': <?php echo esc_js( $pro['price'] ); ?>,
+							'quantity': <?php echo esc_js( $pro['quantity'] ); ?>,
+							'brand': '<?php echo esc_js( $pro['brand'] ); ?>',
+							'index': <?php echo esc_js( $pro['index'] ); ?>,
+							'item_variant': '<?php echo esc_js( $pro['item_variant'] ); ?>',
+							<?php
+							foreach ( $category_names as $index => $category_name ) {
+								?>
+							'item_category<?php echo ( $index > 0 ) ? esc_attr( $index + 1 ) : esc_attr( $first ); ?>': '<?php echo esc_attr( $category_name ); ?>',
+								<?php
+							}
+							?>
+						},
+					<?php } ?>
+				]
+			});
+		<?php
+	}
+}

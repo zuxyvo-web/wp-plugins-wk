@@ -1,0 +1,29 @@
+<wpml-config>
+  <custom-types>
+    <custom-type translate="1" display-as-translated="1">wkmp_news</custom-type>
+  </custom-types>
+  <custom-fields>
+    <custom-field action="translate">seller_id</custom-field>
+  </custom-fields>
+  <admin-texts>
+		<key name="_wkmp_dashboard_endpoint_name"/>
+		<key name="_wkmp_product_list_endpoint_name"/>
+		<key name="_wkmp_add_product_endpoint_name"/>
+		<key name="_wkmp_edit_product_endpoint_name"/>
+		<key name="_wkmp_order_history_endpoint_name"/>
+		<key name="_wkmp_transaction_endpoint_name"/>
+		<key name="_wkmp_profile_endpoint_name"/>
+		<key name="_wkmp_shipping_endpoint_name"/>
+		<key name="_wkmp_become_seller_endpoint_name"/>
+		<key name="_wkmp_admin_dashboard_endpoint_name"/>
+		<key name="_wkmp_notification_endpoint_name"/>
+		<key name="_wkmp_shop_follower_endpoint_name"/>
+		<key name="_wkmp_asktoadmin_endpoint_name"/>
+		<key name="_wkmp_seller_product_endpoint_name"/>
+		<key name="_wkmp_store_endpoint_name"/>
+		<key name="_wkmp_feedbacks_endpoint_name"/>
+		<key name="_wkmp_add_feedback_endpoint_name"/>
+		<key name="_wkmp_favorite_seller_endpoint_name"/>
+		<key name="_wkmp_admin_news_endpoint_name"/>
+	</admin-texts>
+</wpml-config>

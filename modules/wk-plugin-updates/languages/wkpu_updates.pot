@@ -1,0 +1,271 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://webkul.uvdesk.com/en/customer/create-ticket/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-31T10:53:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"language-team: LANGUAGE <EMAIL@ADDRESS>\n"
+"X-Domain: wkpu_updates\n"
+
+#: class-wkpu-envato-functions.php:135
+msgid "An valid API token is required."
+msgstr ""
+
+#: class-wkpu-envato-functions.php:168
+#: class-wkpu-envato-functions.php:172
+msgid "An unknown API error occurred."
+msgstr ""
+
+#. translators: %s current user id
+#: class-wkpu-envato-functions.php:429
+#, php-format
+msgid "User in action: %s: "
+msgstr ""
+
+#. translators: %1$s: Store link, %2$s: Closing tag, %3$s: License page link, %4$s: Closing tag, %5$s: Email tag, %6$s: Closing tag.
+#: class-wkpu-updates-functions.php:94
+#, php-format
+msgid "<div class=\"notice notice-error\"><p><b><span class=\"dashicons dashicons-lock\"></span>Webkul Module License Activation Required: </b>One or more active %1$s Webkul's modules %2$s are missing valid purchase codes. To ensure full functionality and support, please complete the license activation process here on the %3$s license page. %4$s</p><p><span class=\"dashicons dashicons-editor-help\"></span>Need assistance? Contact us at <b>%5$s support@webkul.com %6$s</b></p></div>"
+msgstr ""
+
+#. translators: %1$s: Store link, %2$s: Closing tag, %3$s: Email tag, %4$s: Closing tag.
+#: class-wkpu-updates-functions.php:107
+#, php-format
+msgid "<b><span class=\"dashicons dashicons-lock\"></span>Webkul Module License Activation Required: </b>One or more active %1$s Webkul's modules %2$s are missing valid purchase codes. Please contact <b>Administrator</b> to the complete the activation.<br/><span class=\"dashicons dashicons-editor-help\"></span>Need assistance? Contact us at <b>%3$s support@webkul.com %4$s</b>"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:385
+msgid "Webkul"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:420
+msgid "Connected."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:420
+msgid "Invalid token."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:421
+msgid "Token have some required permission missing."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:422
+msgid "Token have additional permissions."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:432
+msgid "Test API Connection"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:449
+msgid "Envato Token Settings"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:457
+msgid "Envato Token"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:496
+msgid "Invalid or empty token."
+msgstr ""
+
+#. translators: %s: Automatic updates link.
+#: class-wkpu-updates-functions.php:505
+#, php-format
+msgid "Please add the Envato token below to %s from the Plugin's page. It saves the effort of manually downloading the plugin from CodeCanyon and uploading it to the WordPress Plugin update page."
+msgstr ""
+
+#. translators: %s: Automatic updates link.
+#: class-wkpu-updates-functions.php:505
+msgid " update the Envato plugins directly"
+msgstr ""
+
+#. translators: %s: Automatic updates link.
+#: class-wkpu-updates-functions.php:506
+msgid "Follow the steps below to create a new token."
+msgstr ""
+
+#. translators: %s: Envato token link.
+#: class-wkpu-updates-functions.php:509
+#, php-format
+msgid "Generate an Envato API Personal Token by %s."
+msgstr ""
+
+#. translators: %s: Envato token link.
+#: class-wkpu-updates-functions.php:509
+msgid "clicking this link"
+msgstr ""
+
+#. translators: %s: Envato token link.
+#: class-wkpu-updates-functions.php:510
+msgid "Name the token eg “WooCommerce Store”."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:511
+msgid "Ensure the following permissions are enabled:"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:513
+msgid "a. View and search Envato sites"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:514
+msgid "b. Download your purchased items"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:515
+msgid "c. List purchases you've made"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:518
+msgid "Copy the token into the box below."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:519
+msgid "Click the \"Save Changes\" button."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:822
+msgid "See the complete blog"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:871
+msgid "See changelog for all versions"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:925
+msgid "More information about "
+msgstr ""
+
+#: class-wkpu-updates-functions.php:925
+msgid "View Details"
+msgstr ""
+
+#. translators: %1$d: Completed count, %2$d: Pushed count.
+#: class-wkpu-updates-functions.php:1001
+#, php-format
+msgid "%1$d out of %2$d plugins' meta have been updated."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:1315
+#: class-wkpu-updates-functions.php:1325
+#: class-wkpu-updates-functions.php:1371
+msgid "Purchase Code Saved"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:1320
+msgid "Purchase Code is not Correct"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:1330
+msgid "Please  provide valid details"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:1333
+#: class-wkpu-updates-functions.php:1404
+msgid "Nonce not verified"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:1400
+msgid "Purchase Code Removed"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:1427
+msgid "Module License"
+msgstr ""
+
+#: class-wkpu-updates.php:158
+msgid "You are not authorized. Kindly remove the custom script and add the license key."
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:37
+msgid "Module List"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:38
+msgid "Modules List"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:95
+msgid "Plugin"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:96
+msgid "Version"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:97
+msgid "Purchase From"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:98
+msgid "Purchase Code"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:99
+msgid "Support Till"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:100
+msgid "Status"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:101
+msgid "Action"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:155
+#: helper/admin/class-wkwc-pcc-license-table.php:177
+msgid "Pending"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:167
+msgid "Codecanyon"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:168
+msgid "Webkul Store"
+msgstr ""
+
+#. translators: %s: Module Name.
+#: helper/admin/class-wkwc-pcc-license-table.php:175
+#, php-format
+msgid "Enter code of %s"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:177
+msgid "Approved"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:177
+msgid "Expired"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:178
+msgid "Activate"
+msgstr ""
+
+#: helper/admin/class-wkwc-pcc-license-table.php:178
+msgid "Remove"
+msgstr ""
+
+#. translators: Interval.
+#. translators: %d: interval
+#: helper/class-wkpu-background-process.php:402
+#: helper/class-wkpu-updates-background-process.php:178
+#, php-format
+msgid "Every %d minutes"
+msgstr ""
+
+#. translators: %1$d: Completed count, %2$d: Pushed count.
+#: helper/class-wkpu-updates-background-plugins.php:92
+#, php-format
+msgid "%1$d out of %2$d plugins meta has been updated."
+msgstr ""
