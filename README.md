@@ -30,3 +30,4 @@ Una solución optimizada para la gestión de funcionalidades específicas en ent
    cd wp-content/plugins/
    git clone [https://github.com/zuxyvo-web/wp-plugins-wk.git](https://github.com/zuxyvo-web/wp-plugins-wk.git)
    ```
+# wp-orders
